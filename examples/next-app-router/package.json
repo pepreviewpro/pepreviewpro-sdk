@@ -12,13 +12,13 @@
 		"@pepreviewpro/next": "workspace:*",
 		"@pepreviewpro/react": "workspace:*",
 		"@pepreviewpro/server": "workspace:*",
-		"next": "16.4.2",
+		"next": "16.5.1",
 		"react": "19.3.1",
 		"react-dom": "19.3.1"
 	},
 	"devDependencies": {
-		"@playwright/test": "^1.64.1",
-		"@types/react": "^19.3.0",
+		"@playwright/test": "^1.65.2",
+		"@types/react": "^19.3.3",
 		"@types/react-dom": "^19.3.0",
 		"typescript": "6.0.3"
 	}

@@ -54,7 +54,7 @@
 		"directory"
 	],
 	"devDependencies": {
-		"ai": "^7.0.159",
+		"ai": "^7.1.1",
 		"zod": "^4.6.7"
 	}
 }
