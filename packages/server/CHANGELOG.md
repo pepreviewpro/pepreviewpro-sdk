@@ -1,5 +1,14 @@
 # @pepreviewpro/server
 
+## 0.3.0
+
+### Patch Changes
+
+- 285b66a: Built and tested with the latest tooling. No API changes.
+- Updated dependencies [285b66a]
+  - @pepreviewpro/core@0.3.0
+  - @pepreviewpro/browser@0.3.0
+
 ## 0.2.0
 
 ### Minor Changes
